@@ -1,6 +1,6 @@
 module go.opentelemetry.io/otel/sdk
 
-go 1.20
+go 1.25.0
 
 replace go.opentelemetry.io/otel => ../
 
@@ -10,7 +10,7 @@ require (
 	github.com/stretchr/testify v1.8.4
 	go.opentelemetry.io/otel v1.21.0
 	go.opentelemetry.io/otel/trace v1.21.0
-	golang.org/x/sys v0.14.0
+	golang.org/x/sys v0.45.0
 )
 
 require (
